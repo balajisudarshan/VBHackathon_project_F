@@ -216,19 +216,28 @@
   }
 
   .sidebar-filters {
-    width: 100%;
+    width: 80%;
     position: relative; /* remove sticky */
     top: 0;
     box-shadow: 0 4px 10px rgba(0,0,0,0.05);
   }
 
-  .vehicleContainer h1 { font-size: 2rem; }
+  .vehicleContainer h1 { font-size: 1.4rem; }
 
   .featured-container {
-    gap: 20px;
-    grid-template-columns: 1fr;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
   }
 
+  .vehicleContainer{
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+  }
   .vehicle-card {
     max-width: 80%;
   }
